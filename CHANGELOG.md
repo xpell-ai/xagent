@@ -1,5 +1,9 @@
 # Changelog
 
+## [2.1.0] — Unreleased candidate
+
+Includes the reviewed durable Actions and Agent plugin capabilities. The optional Providers peer is exact 2.1.0 in the published metadata.
+
 ## Unreleased — optional Agent Plugins T4
 
 - Authorize every reconciliation row and lookahead before counts/cursors/repair; recheck terminal policy and registry epoch without changing public pagination or schemas.
