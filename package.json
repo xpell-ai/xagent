@@ -141,6 +141,7 @@
     "@xpell/xai-providers": "2.0.8"
   },
   "devDependencies": {
+    "better-sqlite3": "12.11.1",
     "@types/node": "^22.0.0",
     "@xpell/node": "workspace:*",
     "typescript": "^7.0.2",
