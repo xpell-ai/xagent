@@ -1,6 +1,6 @@
 {
   "name": "@xpell/agent",
-  "version": "2.0.8",
+  "version": "2.1.0",
   "publishConfig": {
     "access": "public"
   },
@@ -138,14 +138,14 @@
   "license": "MIT",
   "peerDependencies": {
     "@xpell/node": "workspace:*",
-    "@xpell/xai-providers": "2.0.8"
+    "@xpell/xai-providers": "workspace:2.1.0"
   },
   "devDependencies": {
     "better-sqlite3": "12.11.1",
     "@types/node": "^22.0.0",
     "@xpell/node": "workspace:*",
     "typescript": "^7.0.2",
-    "@xpell/xai-providers": "2.0.8"
+    "@xpell/xai-providers": "workspace:2.1.0"
   },
   "engines": {
     "node": ">=22.0.0"
